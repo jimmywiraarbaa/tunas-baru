@@ -57,8 +57,10 @@ export default function Footer() {
             <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.4rem', marginBottom: '0.8rem' }}>
               TUNAS BARU
             </h3>
-            <p style={{ fontSize: '0.9rem', maxWidth: 240 }}>
-              Elegansi abadi dalam setiap gelang Pandora. Merayakan momen berharga Anda.
+            <p style={{ fontSize: '0.9rem', maxWidth: 240, lineHeight: 1.5 }}>
+              Sungai Duo, Kec. Sitiung,<br />
+              Kabupaten Dharmasraya,<br />
+              Sumatera Barat.
             </p>
           </div>
 
@@ -66,7 +68,6 @@ export default function Footer() {
             title="Koleksi"
             links={['Gelang Hitam', 'Gelang Merah', 'Set Tiga Gelang', 'Semua Produk']}
           />
-          <FooterCol title="Bantuan" links={['Pengiriman', 'Pengembalian', 'Garansi', 'FAQ']} />
           <SocialCol />
         </div>
 
